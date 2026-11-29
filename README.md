@@ -40,9 +40,3 @@ Feel free to explore my projects, connect on LinkedIn, or check out my GitHub st
   <img src="https://github-readme-stats.vercel.app/api?username=shravanakumarpatil-123&show_icons=true&theme=radical" alt="GitHub stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shravanakumarpatil-123&layout=compact" alt="Top Languages"/>
 </p>
-
-## Metrics
-
-<p align="center">
-  <img src="./metrics.svg" alt="Metrics"/>
-</p>
