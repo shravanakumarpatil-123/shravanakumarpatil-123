@@ -1,3 +1,5 @@
+# Shravanakumar Patil
+
 <div align="center">
   <img src="./banner.svg" width="100%" alt="Shravanakumar Patil"/>
 </div>
@@ -15,24 +17,18 @@
 
 ## About Me
 
-- 🎓 B.Tech. Computer Science Engineering @ **PES University, RR Campus** (2024–2028)
-- 🤖 Passionate about **AI/ML, Deep Learning, and Full-Stack Development**
-- 🧠 Exploring **Machine Learning and Deep Learning** through hands‑on projects and research
-- 💻 Strong foundation in **C++, Python, JavaScript, and Data Structures & Algorithms**
-- 📊 Experienced with **NumPy, Pandas, Scikit‑learn, Matplotlib**, and ML model development
-- 🏗️ Building real‑world projects combining **AI/ML, software engineering, and problem‑solving**
-- 🔍 Currently exploring **Deep Learning, MLOps, and advanced AI applications**
+- 🎓 B.Tech. Computer Science Engineering @ PES University, RR Campus (2024–2028)
+- 🤖 Passionate about AI/ML, Deep Learning, and Full-Stack Development
+- 🧠 Exploring Machine Learning and Deep Learning through hands‑on projects and research
+- 💻 Strong foundation in C++, Python, JavaScript, and Data Structures & Algorithms
+- 📊 Experienced with NumPy, Pandas, Scikit‑learn, Matplotlib, and ML model development
+- 🏗️ Building real‑world projects combining AI/ML, software engineering, and problem‑solving
+- 🔍 Currently exploring Deep Learning, MLOps, and advanced AI applications
 - 🏆 200+ problems solved on Leetcode, national‑level participant at Smart India Hackathon 2024
 
-## Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| **Village Development** | A community‑focused software solution aimed at improving rural infrastructure and data management. |
-| **PES Connect** | Platform connecting students, faculty, and industry partners for collaborative projects and internships. |
-| **Socratic Mirror** | LLM‑powered reflective learning tool that guides users through Socratic questioning to deepen understanding. |
-
 ## Tech Stack
+
+# Shravanakumar Patil
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,js,react,nodejs,mongodb,git,linux" />
@@ -50,9 +46,3 @@
 <p align="center">
   <img src="./metrics.svg" alt="Metrics"/>
 </p>
-
-## Certificates & Resume
-
-You can find my certificates and detailed experience in my resume (linked below).
-
-[Resume (PDF)](https://github.com/shravanakumarpatil-123/shravanakumarpatil-123/raw/main/RESUME.pdf)
