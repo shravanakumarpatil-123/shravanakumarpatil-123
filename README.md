@@ -10,6 +10,11 @@
 
 <br/><br/>
 
+<!-- *** INSERT YOUR CUSTOM TEXT HERE *** -->
+**Welcome to my profile!**  
+I’m a Machine‑Learning Engineer and Full‑Stack Developer studying at PES University.  
+Feel free to explore my projects, connect on LinkedIn, or check out my GitHub stats below.
+
 <!-- Badges -->
 <a href="https://linkedin.com/in/shravanakumar-patil-4a566832b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://leetcode.com/u/shravanakumarpatil/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
