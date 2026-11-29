@@ -1,4 +1,4 @@
-#Shravanakumar Patil
+Shravanakumar Patil
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=4F8CFF&center=true&vCenter=true&width=650&lines=ML%20Engineer%20%40%20PES%20University%20%C2%B7%20AI%2FML%20%C2%B7%20Full-Stack%20Dev"
      alt="Typing SVG"/>
