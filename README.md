@@ -1,4 +1,3 @@
-# Shravanakumar Patil
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/shravanakumarpatil-123/shravanakumarpatil-123/main/banner.svg?cachebust=20231129"
