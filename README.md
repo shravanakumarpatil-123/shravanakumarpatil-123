@@ -1,7 +1,7 @@
 # Shravanakumar Patil
 
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Shravanakumar Patil"/>
+  <img src="https://raw.githubusercontent.com/shravanakumarpatil-123/shravanakumarpatil-123/main/banner.svg?cachebust=20231129" width="100%" alt="Shravanakumar Patil"/>
 </div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=4F8CFF&center=true&vCenter=true&width=650&lines=ML%20Engineer%20%40%20PES%20University%20%C2%B7%20AI%2FML%20%C2%B7%20Full-Stack%20Dev" alt="Typing SVG"/>
