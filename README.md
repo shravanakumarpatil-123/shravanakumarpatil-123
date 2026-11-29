@@ -42,8 +42,3 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shravanakumarpatil-123&layout=compact" alt="Top Languages"/>
 </p>
 
-## Metrics  *(live GitHub‑stats badge – always shows the correct name)*
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shravanakumarpatil-123&show_icons=true&theme=radical" alt="Metrics"/>
-</p>
